@@ -1,0 +1,23 @@
+{
+  "name": "registration-system",
+  "version": "1.0.0",
+  "description": "Intelligent Registration System with Automation Testing",
+  "main": "index.html",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [
+    "registration",
+    "automation",
+    "playwright",
+    "testing"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
